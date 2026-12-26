@@ -661,3 +661,6 @@ body.sub { background: radial-gradient(1200px 600px at 75% -10%, rgba(217, 98, 4
 .foot-big:hover i { transform: translate(8%, -8%) rotate(8deg); }
 
 @media (prefers-reduced-motion: reduce) { .grain { animation: none; } }
+
+/* Panels wait off the right edge before they slide in; clip them so the page cannot move sideways. */
+main { overflow-x: clip; }
